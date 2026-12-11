@@ -103,4 +103,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59d1155ba0cee0a4ca1f24289851ecb9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Rotation
-  rotationSpeed: {x: 0, y: 90, z: 0}
+  rotationSpeed: {x: 90, y: 90, z: 90}
